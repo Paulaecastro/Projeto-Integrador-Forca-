@@ -1,0 +1,24 @@
+# Executaveis e arquivos compilados
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.bin
+
+# Arquivos de build e debug
+*.pdb
+*.ilk
+*.idb
+
+# IDEs e editores
+.vscode/
+.idea/
+*.layout
+*.depend
+*.cbp
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
